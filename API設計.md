@@ -1,4 +1,4 @@
-##Register window_id to User
+##Register window_id on User Table
 
 ```
 HTTP Method: Post
