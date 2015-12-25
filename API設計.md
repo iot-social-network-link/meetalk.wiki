@@ -3,7 +3,7 @@
 ```
 URL: 後からここにAPIのパスかきます。
 HTTP Method: Post
-argument: user_id, window_id
+Argument: user_id, window_id
 Return: True or False (result of registering the window_id)
 ```
 
@@ -12,7 +12,7 @@ Return: True or False (result of registering the window_id)
 ```
 URL: 後からここにAPIのパスかきます。
 HTTP Method: Get
-argument: user_id
+Argument: user_id
 Return: window_id
 ```
 
