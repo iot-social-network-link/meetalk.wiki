@@ -32,3 +32,13 @@ $ git push origin feature/client-***(機能名)
 ■ 4.githubでプルリクエスト(featur -> developへのプル)
 http://qiita.com/samurairunner/items/7442521bce2d6ac9330b
 </pre>
+
+## git-flowでの手順
+
+<pre>
+■ 事前準備
+$ brew install git-flow
+
+■ ブランチ作成
+git flow feature start xxx
+</pre>
