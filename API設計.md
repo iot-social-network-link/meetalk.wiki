@@ -28,11 +28,12 @@ Return: True or False (result of registering the window_id)
 
 ##Get window_id with user_id
 
+小島案)user_idから、ユーザ情報を取得する
 ```
 URL: 後からここにAPIのパスかきます。
 HTTP Method: Get
 Argument: user_id
-Return: window_id
+Return: gender, name, window_id
 ```
 
 松木案)widから、ユーザ情報取得する
@@ -50,6 +51,19 @@ HTTP Method: Delete
 Argument: window_id, roomid
 Return: true / false
 ```
+
+小島案)user_idでユーザ情報を消す。 
+　　　(個人的にはクライアント側では常に一意にユーザきめれる識別子(自分のuser_id)を保持しておき、
+　　　　それでAPIを操作するべきだと思っている。理由はAPIがシンプルになること、クライアント側で保持しておくデータも少なくてすみ
+　　　　、実装がシンプルになるのではと思う。)
+```
+URL: 後からここにAPIのパスかきます。
+HTTP Method: Delete
+Argument: user_id
+Return: true / false (result of registering the window_id)
+```
+
+
 機能：
 ・指定されたuserを削除する
 ・指定されたroomの人数を減らす。例：男の削除リクエストされたら、男2人→男1人
