@@ -4,7 +4,7 @@
 URL: 後からここにAPIのパスかきます。
 HTTP Method: Post
 argument: user_id, window_id
-Return: True or False (result of registering the ID)
+Return: True or False (result of registering the window_id)
 ```
 
 ##Get window_id with user_id
