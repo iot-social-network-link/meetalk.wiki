@@ -1,3 +1,21 @@
+# APIs for step1
+
+## 今回作ったAPI
+
+- 部屋に4人いるときだけTrueを返すAPI(http://localhost:3000/api/v1/room_full/$room_id)
+- roomに入っている全ユーザ情報を返すAPI(http://localhost:3000/api/v1/users/$room_id)
+- データベースに入っている全ユーザ情報を返すAPI(http://localhost:3000/api/v1/users)
+- データベースに入っている全ルーム情報を返すAPI(http://localhost:3000/api/v1/rooms)
+
+## JSONで取得したいとき
+
+以下のように".json"を付け足してくださいな。
+
+- http://localhost:3000/api/v1/full_room/1.json
+- http://localhost:3000/api/v1/users.json
+
+
+
 ##Register window_id on User Table
 
 ```
