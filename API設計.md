@@ -15,6 +15,7 @@
 - http://localhost:3000/api/v1/users.json
 
 
+# APIs for step2
 
 ##Register window_id on User Table
 
@@ -34,4 +35,21 @@ Argument: user_id
 Return: window_id
 ```
 
+松木案)widから、ユーザ情報取得する
+```
+URL: 後からここにAPIのパスかきます。
+HTTP Method: Get
+Argument: window_id, roomid
+Return: gender,name
+```
 
+##Delete user_id
+```
+URL: 後からここにAPIのパスかきます。
+HTTP Method: Delete
+Argument: window_id, roomid
+Return: true / false
+```
+機能：
+・指定されたuserを削除する
+・指定されたroomの人数を減らす。例：男の削除リクエストされたら、男2人→男1人
