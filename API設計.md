@@ -19,6 +19,8 @@
 
 ##Register window_id on User Table
 
+・GetAPIで同室にいる他ユーザ情報取得するためのキー(wid)を保存する
+・登録処理は、それぞれのユーザが入室後に行う。理由：skywayで発行されるキー(windowid)をサーバに保存したいため
 ```
 URL: 後からここにAPIのパスかきます。
 HTTP Method: Post
@@ -36,12 +38,12 @@ Argument: user_id
 Return: gender, name, window_id
 ```
 
-松木案)widから、ユーザ情報取得する
+松木案)widから、同室にいる他ユーザ情報取得する
 ```
 URL: 後からここにAPIのパスかきます。
 HTTP Method: Get
 Argument: window_id, roomid
-Return: gender,name
+Return: userid,gender,name
 ```
 
 ##Delete user_id
