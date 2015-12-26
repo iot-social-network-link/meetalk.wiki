@@ -1,7 +1,7 @@
 # APIs for step1
 
 
-## Check whether there are four member or not.
+## Check whether there are four member or not
 ```
 URL: http://localhost:3000/api/v1/room_full/$room_id
 HTTP Method: Get
@@ -17,16 +17,13 @@ Argument: room_id
 Return: Users (all user information in the room)
 ```
 
-## データベースに入っている全ユーザ情報を返すAPI(http://localhost:3000/api/v1/users)
-## データベースに入っている全ルーム情報を返すAPI(http://localhost:3000/api/v1/rooms)
-
 ## JSONで取得したいとき
 
 以下のように".json"を付け足してくださいな。
-
+```
 - http://localhost:3000/api/v1/full_room/1.json
 - http://localhost:3000/api/v1/users.json
-
+```
 
 # APIs for step2
 
@@ -62,3 +59,9 @@ Return: true / false
 機能：
 ・指定されたuserを削除する
 ・指定されたroomの人数を減らす。例：男の削除リクエストされたら、男2人→男1人
+
+#その他
+## データベースに入っている全ユーザ情報を返すAPI
+(http://localhost:3000/api/v1/users)
+## データベースに入っている全ルーム情報を返すAPI
+(http://localhost:3000/api/v1/rooms)
