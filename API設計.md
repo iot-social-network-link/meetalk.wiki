@@ -19,8 +19,8 @@
 
 ##Register window_id on User Table
 
-・GetAPIで同室にいる他ユーザ情報取得するためのキー(wid)を保存する
-・登録処理は、それぞれのユーザが入室後に行う。理由：skywayで発行されるキー(windowid)をサーバに保存したいため
+- GetAPIで同室にいる他ユーザ情報取得するためのキー(wid)を保存する
+- 登録処理は、それぞれのユーザが入室後に行う。理由：skywayで発行されるキー(windowid)をサーバに保存したいため
 ```
 URL: 後からここにAPIのパスかきます。
 HTTP Method: Post
