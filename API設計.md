@@ -1,11 +1,24 @@
 # APIs for step1
 
-## 今回作ったAPI
 
-- 部屋に4人いるときだけTrueを返すAPI(http://localhost:3000/api/v1/room_full/$room_id)
-- roomに入っている全ユーザ情報を返すAPI(http://localhost:3000/api/v1/users/$room_id)
-- データベースに入っている全ユーザ情報を返すAPI(http://localhost:3000/api/v1/users)
-- データベースに入っている全ルーム情報を返すAPI(http://localhost:3000/api/v1/rooms)
+## Check whether there are four member or not.
+```
+URL: http://localhost:3000/api/v1/room_full/$room_id
+HTTP Method: Get
+Argument: room_id
+Return: True or False
+```
+
+## Get All user information in the room
+```
+URL: http://localhost:3000/api/v1/users/$room_id
+HTTP Method: Get
+Argument: room_id
+Return: Users (all user information in the room)
+```
+
+## データベースに入っている全ユーザ情報を返すAPI(http://localhost:3000/api/v1/users)
+## データベースに入っている全ルーム情報を返すAPI(http://localhost:3000/api/v1/rooms)
 
 ## JSONで取得したいとき
 
@@ -28,42 +41,21 @@ Argument: user_id, window_id
 Return: True or False (result of registering the window_id)
 ```
 
-##Get window_id with user_id
+##Get User info with window_id and room_id
 
-小島案)user_idから、ユーザ情報を取得する
 ```
 URL: 後からここにAPIのパスかきます。
 HTTP Method: Get
-Argument: user_id
-Return: gender, name, window_id
-```
-
-松木案)widから、同室にいる他ユーザ情報取得する
-```
-URL: 後からここにAPIのパスかきます。
-HTTP Method: Get
-Argument: window_id, roomid
-Return: userid,gender,name
+Argument: window_id, room_id
+Return: user_id,gender,name
 ```
 
 ##Delete user_id
 ```
 URL: 後からここにAPIのパスかきます。
 HTTP Method: Delete
-Argument: window_id, roomid
+Argument: window_id, room_id
 Return: true / false
-```
-
-小島案)user_idでユーザ情報を消す。
-
-(個人的にはクライアント側では常に一意にユーザきめれる識別子(自分のuser_id)を保持しておき、
-それでAPIを操作するべきだと思っている。理由はAPIがシンプルになること、クライアント側で常に保持しておくデータは一つだけですみ(user_idだだけ保持しておけば、どのデータも取得、登録、削除できる)、実装がシンプルになると思う。)
-
-```
-URL: 後からここにAPIのパスかきます。
-HTTP Method: Delete
-Argument: user_id
-Return: true / false (result of registering the window_id)
 ```
 
 
