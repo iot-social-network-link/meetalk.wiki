@@ -33,7 +33,7 @@ Return: Users (all user information in the room)
 - 登録処理は、それぞれのユーザが入室後に行う。理由：skywayで発行されるキー(windowid)をサーバに保存したいため
 ```
 URL: 後からここにAPIのパスかきます。
-HTTP Method: Post
+HTTP Method: Put
 Argument: user_id, window_id
 Return: True or False (result of registering the window_id)
 ```
