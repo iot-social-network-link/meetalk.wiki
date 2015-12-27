@@ -42,6 +42,22 @@ http://tnakamura.hatenablog.com/entry/2014/07/17/113000
 
 ## 環境整備
 
+### コマンドをたたく時の注意
+
+* 基本的にbin/を頭につける
+
+```
+$ bin/rails s
+$ bin/rake db:migrate
+```
+
+rails 4.1以降から`bundle exec`ではなく、`bin/`になったみたい。
+
+#### 毎回うつのが面倒な人へ
+
+direnvを使えば解決します。
+http://qiita.com/kompiro/items/5fc46089247a56243a62
+
 ### 新しくpullしたときにしたほうがいいこと
 
 * Gemfileが変更されている場合
