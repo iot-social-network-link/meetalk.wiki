@@ -32,6 +32,14 @@ $ rake db:seed
 
 db/seeds.rbが実行される。
 
+### ベストプラクティスのチェック
+
+```
+$ rails_best_practices -f html .
+```
+
+http://tnakamura.hatenablog.com/entry/2014/07/17/113000
+
 ## 環境整備
 
 ### 新しくpullしたときにしたほうがいいこと
