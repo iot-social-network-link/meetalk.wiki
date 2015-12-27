@@ -63,7 +63,7 @@ http://qiita.com/kompiro/items/5fc46089247a56243a62
 * Gemfileが変更されている場合
 
 ```
-$ bundle install --path /vendor/bundle
+$ bundle install --path vendor/bundle
 ```
 
 1回パスを指定すると、.bundle/configに`BUNDLE_PATH: vendor/bundle`
