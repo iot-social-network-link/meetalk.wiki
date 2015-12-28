@@ -23,3 +23,17 @@ setlocal tabstop=2 shiftwidth=2 softtabstop=2
 setlocal autoindent
 ```
 参考サイト：http://spangled-shalalala.hatenablog.com/entry/2014/06/10/224231
+
+##vimからRubyリファレンスを参照
+
+.vimrcに以下を追加。(NeoBundleをインストールしていない人は入れてください。)
+```
+NeoBundle 'thinca/vim-ref'
+NeoBundle 'yuku-t/vim-ref-ri'
+```
+あとは、調べたい
+クラスやメソッドの上でshift-kを押すだけで、
+その説明が見れます。便利!!
+
+
+
