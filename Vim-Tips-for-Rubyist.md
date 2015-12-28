@@ -8,7 +8,7 @@ Rubyを書いている途中で出会うRubyを書く時に便利なvim tipsを�
 ## Rubyのインデント
 
 Rubyではタブ幅2を推奨しているとのこと。
-以下のように設定すれば、tabで2spaceとなる。
+以下のように設定すれば、tabは2spaceとなる。
 
 ```
 mkdir .vim/indent
