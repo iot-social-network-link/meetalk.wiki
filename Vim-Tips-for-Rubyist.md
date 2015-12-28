@@ -1,4 +1,11 @@
-##Rubyのインデント
+# Vim Tips for Rubyist
+
+僕はvimが好きだ。でもRubyは初心者だ。
+これからきっと、meetalk開発でRubyでプログラムをたくさん書くことになると思う。
+Rubyを書いている途中で出会うRubyを書く時に便利なvim tipsをここに書いていくこととする。
+
+
+## Rubyのインデント
 
 Rubyではタブ幅2を推奨しているとのこと。
 以下のように設定すれば、tabで2spaceとなる。
