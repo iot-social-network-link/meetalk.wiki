@@ -5,6 +5,7 @@
 ・他ユーザ名取得API
 
 `api connect: url=/api/v1/user/4.jsonwith wid: ac0c44R_47470030752852701601830505420461`
+
 `result: true  from:/api/v1/user/4.json`
 
 ・自ユーザ情報登録API
@@ -17,4 +18,5 @@
 ・満室判定API
 
 `api connect: url=/api/v1/room_full/1.json`
+
 `result: true  from:/api/v1/room_full/1.json`
