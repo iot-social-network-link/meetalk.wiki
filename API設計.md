@@ -24,8 +24,9 @@ URL: http://localhost:3000/api/v1/user/1
 HTTP Method: Put
 Argument: user_id, window_id
 Return: True or False (result of registering the window_id)
-Ex:$ curl -X PUT http://localhost:3000/api/v1/user/1 -d "window_id=test2"
 ```
+以下でテストできます。
+$ curl -X PUT http://localhost:3000/api/v1/user/1 -d "window_id=test2"
 
 
 
