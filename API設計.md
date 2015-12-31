@@ -1,4 +1,4 @@
-# Implemented APIs 
+# 実装済のAPI
 
 ## Check whether there are four member or not
 ```
@@ -24,9 +24,10 @@ URL: http://localhost:3000/api/v1/user/1
 HTTP Method: Put
 Argument: user_id, window_id
 Return: True or False (result of registering the window_id)
+Ex:$ curl -X PUT http://localhost:3000/api/v1/user/1 -d "window_id=test2"
 ```
 
-$ curl -X PUT http://localhost:3000/api/v1/user/1 -d "window_id=test2"
+
 
 ##Get User info with window_id and room_id
 
@@ -54,7 +55,7 @@ http://localhost:3000/api/v1/window_id/test2.json?room_id=4
 - http://localhost:3000/api/v1/users.json
 ```
 
-#Future API
+#Todo
 今後、実装予定のAPI
 
 ##Delete user_id
