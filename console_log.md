@@ -20,3 +20,5 @@
 `api connect: url=/api/v1/room_full/1.json`
 
 `result: true  from:/api/v1/room_full/1.json`
+
+※debugフラグ導入して、本番ではログでないようにする必要あり
