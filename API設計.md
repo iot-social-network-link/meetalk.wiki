@@ -33,7 +33,7 @@ $ curl -X PUT http://localhost:3000/api/v1/user/1 -d "window_id=test2"
 ##Get User info with window_id and room_id
 
 ```
-URL: 後からここにAPIのパスかきます。
+URL: http://localhost:3000/api/v1/window_id/$window_id?$room_id
 HTTP Method: Get
 Argument: window_id, room_id
 Return: user_id,gender,name
