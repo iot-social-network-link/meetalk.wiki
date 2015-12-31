@@ -1,5 +1,4 @@
-# APIs for step1
-
+# Implemented APIs 
 
 ## Check whether there are four member or not
 ```
@@ -16,17 +15,6 @@ HTTP Method: Get
 Argument: room_id
 Return: Users (all user information in the room)
 ```
-
-## JSONで取得したいとき
-
-以下のように".json"を付け足してくださいな。
-```
-- http://localhost:3000/api/v1/full_room/1.json
-- http://localhost:3000/api/v1/users.json
-```
-
-# APIs for step2
-
 ##Register window_id on User Table
 
 - GetAPIで同室にいる他ユーザ情報取得するためのキー(wid)を保存する
@@ -56,6 +44,19 @@ room_idがOptional(room_idを指定した場合だけ検索条件に追加)に�
 http://localhost:3000/api/v1/window_id/test2.json?room_id=4
 
 
+
+
+## JSONで取得したいとき
+
+以下のように".json"を付け足してくださいな。
+```
+- http://localhost:3000/api/v1/full_room/1.json
+- http://localhost:3000/api/v1/users.json
+```
+
+#Future API
+今後、実装予定のAPI
+
 ##Delete user_id
 ```
 URL: 後からここにAPIのパスかきます。
@@ -64,13 +65,3 @@ Argument: window_id, room_id
 Return: true / false
 ```
 
-
-機能：
-・指定されたuserを削除する
-・指定されたroomの人数を減らす。例：男の削除リクエストされたら、男2人→男1人
-
-#その他
-## データベースに入っている全ユーザ情報を返すAPI
-(http://localhost:3000/api/v1/users)
-## データベースに入っている全ルーム情報を返すAPI
-(http://localhost:3000/api/v1/rooms)
